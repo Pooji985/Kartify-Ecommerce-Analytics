@@ -20,7 +20,23 @@ Kartify transforms synthetic e-commerce data into meaningful business insights t
 
 ## Dashboard Preview
 
-*Dashboard screenshots are available in the `screenshots` folder.*
+### Executive Overview
+![Executive Overview](screenshots/Executive_Overview_01.png)
+
+### Funnel & Abandonment
+![Funnel & Abandonment](screenshots/Funnel_Abandonment_02.png)
+
+### Product Performance
+![Product Performance](screenshots/Product_Performance_03.png)
+
+### Customer Analytics
+![Customer Analytics](screenshots/Customer_Analytics_04.png)
+
+### Retention & Recommendations
+![Retention & Recommendations](screenshots/Retention_Recommendations_05.png)
+
+### Data Model
+![Data Model](screenshots/Data_Model_06.png)
 
 ## Tools & Technologies
 
