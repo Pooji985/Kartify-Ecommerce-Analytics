@@ -61,9 +61,15 @@ Kartify/
 │   ├── dax/
 │   │   └── measures.md
 │   ├── Kartify_Dashboard.pbix
-│   └── Kartify_Theme.json
+│   └── Kartify_Dashboard_Theme.json
 ├── screenshots/
-│   └── kartify_banner.webp
+│   ├── kartify_banner.webp
+│   ├── Executive_Overview_01.png
+│   ├── Funnel_Abandonment_02.png
+│   ├── Product_Performance_03.png
+│   ├── Customer_Analytics_04.png
+│   ├── Retention_Recommendations_05.png
+│   └── Data_Model_06.png
 └── README.md
 ```
 
