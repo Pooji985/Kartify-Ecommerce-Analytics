@@ -1,0 +1,95 @@
+{
+  "name": "QriusAI - Kartify Executive Dark Red",
+  "dataColors": [
+    "#C0293D",
+    "#E2707B",
+    "#7A1D29",
+    "#D9A0A8",
+    "#902334",
+    "#3FA76C",
+    "#8C8C90",
+    "#F2C6CB",
+    "#5C1620",
+    "#4A4A4D"
+  ],
+  "background": "#121212",
+  "foreground": "#F5F5F5",
+  "tableAccent": "#C0293D",
+  "good": "#3FA76C",
+  "bad": "#7A1D29",
+  "neutral": "#8C8C90",
+  "maximum": "#C0293D",
+  "center": "#902334",
+  "minimum": "#1C1C1E",
+  "textClasses": {
+    "callout": {
+      "fontFace": "DIN",
+      "fontSize": 32,
+      "color": "#F5F5F5"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#F5F5F5"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#C0293D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#A8A8AC"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#1C1C1E" } }, "transparency": 0 }
+        ],
+        "border": [
+          { "show": true, "color": { "solid": { "color": "#333336" } }, "radius": 10 }
+        ],
+        "outspace": [
+          { "color": { "solid": { "color": "#121212" } } }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#121212" } }, "transparency": 0 }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          { "color": { "solid": { "color": "#C0293D" } }, "fontSize": 28 }
+        ],
+        "categoryLabels": [
+          { "color": { "solid": { "color": "#A8A8AC" } }, "fontSize": 11 }
+        ]
+      }
+    },
+    "multiRowCard": {
+      "*": {
+        "labels": [
+          { "color": { "solid": { "color": "#C0293D" } }, "fontSize": 24 }
+        ],
+        "categoryLabels": [
+          { "color": { "solid": { "color": "#A8A8AC" } }, "fontSize": 11 }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [
+          { "show": false }
+        ]
+      }
+    }
+  }
+}

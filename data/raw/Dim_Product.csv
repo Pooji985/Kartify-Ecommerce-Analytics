@@ -1,0 +1,188 @@
+product_id,product_name,category,sub_category,brand,price,inventory_status
+P1000,PixelWave Soundbar Essential,Electronics,Audio,PixelWave,28750.0,In Stock
+P1001,Nova Tech Wireless Earbuds Essential,Electronics,Audio,Nova Tech,1440.0,In Stock
+P1002,Nova Tech Soundbar Compact,Electronics,Audio,Nova Tech,21650.0,In Stock
+P1003,TechNova Over-Ear Headphones Classic,Electronics,Audio,TechNova,5820.0,In Stock
+P1004,Nova Tech Bluetooth Speaker Lite,Electronics,Audio,Nova Tech,12410.0,Out of Stock
+P1005,TechNova Webcam Deluxe,Electronics,Cameras,TechNova,,In Stock
+P1006,Nova Tech Action Camera Classic,Electronics,Cameras,Nova Tech,1280.0,Low Stock
+P1007,Nova Tech Instant Camera Deluxe,Electronics,Cameras,Nova Tech,11830.0,In Stock
+P1008,PixelWave Instant Camera Essential,Electronics,Cameras,PixelWave,44580.0,In Stock
+P1009,Nova Tech Webcam Deluxe,Electronics,Cameras,Nova Tech,21010.0,In Stock
+P1010,TechNova Laptop Sleeve Plus,Electronics,Laptop Accessories,TechNova,1190.0,Out of Stock
+P1011,  Nova Tech Wireless Mouse Classic  ,Electronics,Laptop Accessories,Nova Tech,14470.0,In Stock
+P1012,TechNova Wireless Mouse Plus,Electronics,Laptop Accessories,TechNova,,In Stock
+P1013,TechNova Cooling Pad Plus,Electronics,Laptop Accessories,TechNova,6270.0,In Stock
+P1014,TechNova Laptop Sleeve Everyday,Electronics,Laptop Accessories,TechNova,6430.0,In Stock
+P1015,  PixelWave Smart Bulb Lite  ,Electronics,Smart Home,PixelWave,13740.0,Out of Stock
+P1016,TechNova Smart Bulb Classic,Electronics,Smart Home,TechNova,15470.0,In Stock
+P1017,TechNova Smart Plug Max,Electronics,Smart Home,TechNova,25940.0,In Stock
+P1018,Nova Tech Smart Speaker Deluxe,Electronics,Smart Home,Nova Tech,3090.0,In Stock
+P1019,Nova Tech Smart Plug Essential,Electronics,Smart Home,Nova Tech,1730.0,In Stock
+P1020,Nova Tech Phone Case Compact,Mobile Accessories,Cases & Covers,Nova Tech,1580.0,In Stock
+P1021,SolCharge Clear Case Essential,Mobile Accessories,Cases & Covers,SolCharge,1240.0,In Stock
+P1022,SolCharge Clear Case Premium,Mobile Accessories,Cases & Covers,SolCharge,820.0,In Stock
+P1023,SwiftGear Phone Case Classic,Mobile Accessories,Cases & Covers,SwiftGear,210.0,In Stock
+P1024,SwiftGear Rugged Case Essential,Mobile Accessories,Cases & Covers,SwiftGear,810.0,In Stock
+P1025,SwiftGear Fast Charger Compact,Mobile Accessories,Chargers & Cables,SwiftGear,1000.0,In Stock
+P1026,SwiftGear Car Charger Pro,Mobile Accessories,Chargers & Cables,SwiftGear,370.0,In Stock
+P1027,SwiftGear Car Charger Max 1027,Mobile Accessories,Chargers & Cables,SwiftGear,280.0,In Stock
+P1028,SwiftGear USB-C Cable Plus,Mobile Accessories,Chargers & Cables,SwiftGear,1930.0,In Stock
+P1029,SolCharge Fast Charger Deluxe,Mobile Accessories,Chargers & Cables,SolCharge,350.0,In Stock
+P1030,SolCharge Slim Power Bank Max,mobile accessories,Power Banks,SolCharge,1090.0,In Stock
+P1031,SolCharge 20000mAh Power Bank Everyday,Mobile Accessories,Power Banks,SolCharge,1090.0,In Stock
+P1032,Nova Tech 20000mAh Power Bank Plus,Mobile Accessories,Power Banks,Nova Tech,1720.0,In Stock
+P1033,SolCharge 10000mAh Power Bank Max,Mobile Accessories,Power Banks,SolCharge,200.0,In Stock
+P1034,SolCharge Slim Power Bank Essential,Mobile Accessories,Power Banks,SolCharge,600.0,In Stock
+P1035,Nova Tech Tempered Glass Deluxe,Mobile Accessories,Screen Protectors,Nova Tech,240.0,In Stock
+P1036,SwiftGear Privacy Screen Guard Essential,Mobile Accessories,Screen Protectors,SwiftGear,570.0,In Stock
+P1037,SolCharge Privacy Screen Guard Lite,Mobile Accessories,Screen Protectors,SolCharge,990.0,In Stock
+P1038,SolCharge Privacy Screen Guard Max,Mobile Accessories,Screen Protectors,SolCharge,190.0,In Stock
+P1039,SwiftGear Tempered Glass Max,Mobile Accessories,Screen Protectors,SwiftGear,2280.0,In Stock
+P1040,ComfortZone Formal Shirt Essential,Fashion & Apparel,Men's Clothing,ComfortZone,780.0,In Stock
+P1041,ComfortZone Track Pants Lite,Fashion & Apparel,Men's Clothing,ComfortZone,2440.0,In Stock
+P1042,ComfortZone Track Pants Plus,Fashion & Apparel,Men's Clothing,ComfortZone,790.0,Low Stock
+P1043,Urban Threads Cotton T-Shirt Plus,Fashion & Apparel,Men's Clothing,Urban Threads,1260.0,In Stock
+P1044,ComfortZone Denim Jacket Lite,Fashion & Apparel,Men's Clothing,ComfortZone,860.0,In Stock
+P1045,ComfortZone Denim Jeans Premium,Fashion & Apparel,Women's Clothing,ComfortZone,,In Stock
+P1046,Urban Threads Kurta Set Compact,Fashion & Apparel,Women's Clothing,Urban Threads,2460.0,In Stock
+P1047,MetroStyle Maxi Dress Max,Fashion & Apparel,Women's Clothing,MetroStyle,1750.0,In Stock
+P1048,MetroStyle Kurta Set Essential,Fashion & Apparel,Women's Clothing,MetroStyle,490.0,Low  Stock
+P1049,ComfortZone Maxi Dress Compact,Fashion & Apparel,Women's Clothing,ComfortZone,1390.0,Out Of Stock 
+P1050,Urban Threads Kids T-Shirt Max,Fashion & Apparel,Kids' Wear,Urban Threads,,Out of Stock
+P1051,ComfortZone Kids T-Shirt Classic,Fashion & Apparel,Kids' Wear,ComfortZone,₹610.00,In-Stock
+P1052,  MetroStyle Kids T-Shirt  ,Fashion & Apparel,Kids' Wear,MetroStyle,1730.0,In Stock
+P1053,MetroStyle Kids Dungaree Premium,Fashion & Apparel,Kids' Wear,MetroStyle,420.0,Low Stock
+P1054,MetroStyle Kids T-Shirt Plus 1054,Fashion & Apparel,Kids' Wear,MetroStyle,2890.0,In Stock
+P1055,MetroStyle Wool Sweater Pro,Fashion & Apparel,Winter Wear,MetroStyle,1370.0,Low Stock
+P1056,ComfortZone Puffer Jacket Plus,Fashion & Apparel,Winter Wear,ComfortZone,1690.0,In Stock
+P1057,ComfortZone Puffer Jacket Everyday,Fashion & Apparel,Winter Wear,ComfortZone,780.0,In Stock
+P1058,ComfortZone Wool Sweater Everyday,Fashion & Apparel,Winter Wear,ComfortZone,1210.0,In Stock
+P1059,MetroStyle Wool Sweater Plus 1059,Fashion & Apparel,Winter Wear,MetroStyle,3840.0,Low Stock
+P1060,ActiveEdge Loafers Classic,Footwear,Men's Footwear,ActiveEdge,2150.0,In Stock
+P1061,StreetStep Formal Shoes Essential,Footwear,Men's Footwear,StreetStep,1150.0,In Stock
+P1062,ActiveEdge Formal Shoes Essential,Footwear,Men's Footwear,ActiveEdge,3200.0,In Stock
+P1063,ActiveEdge Sneakers Max,Footwear,Men's Footwear,ActiveEdge,"₹4,940.00",In Stock
+P1064,StreetStep Sneakers Lite,Footwear,Men's Footwear,StreetStep,650.0,In Stock
+P1065,StreetStep Wedge Heels Premium,Footwear,Women's Footwear,StreetStep,4050.0,In Stock
+P1066,TrailBlaze Wedge Heels Compact,Footwear,Women's Footwear,TrailBlaze,1240.0,In Stock
+P1067,StreetStep Sandals Premium,Footwear,Women's Footwear,StreetStep,1960.0,Low Stock
+P1068,StreetStep Sandals Lite,Footwear,Women's Footwear,StreetStep,5180.0,Low Stock
+P1069,StreetStep Ballet Flats Everyday,Footwear,Women's Footwear,StreetStep,1630.0,In Stock
+P1070,StreetStep School Shoes,Footwear,Kids' Footwear,StreetStep,4670.0,In Stock
+P1071,StreetStep School Shoes Deluxe,Footwear,Kids' Footwear,StreetStep,4690.0,In Stock
+P1072,ActiveEdge Kids Sneakers Everyday,Footwear,Kids' Footwear,ActiveEdge,1240.0,In Stock
+P1073,StreetStep School Shoes Max,Footwear,Kids' Footwear,StreetStep,1420.0,In Stock
+P1074,TrailBlaze School Shoes Classic,Footwear,Kids' Footwear,TrailBlaze,3350.0,Out of Stock
+P1075,TrailBlaze Running Shoes Pro,Footwear,Sports Shoes,TrailBlaze,1040.0,Out of Stock
+P1076,  ActiveEdge Running Shoes Classic  ,Footwear,Sports Shoes,ActiveEdge,4070.0,In Stock
+P1077,  ActiveEdge Running Shoes Compact  ,Footwear,Sports Shoes,ActiveEdge,"₹2,380.00",In Stock
+P1078,StreetStep Trail Shoes Deluxe,Footwear,Sports Shoes,StreetStep,940.0,In Stock
+P1079,StreetStep Running Shoes,Footwear,Sports Shoes,StreetStep,5620.0,In Stock
+P1080,KitchenPro Pressure Cooker Everyday,Home & Kitchen,Cookware,KitchenPro,480.0,In Stock
+P1081,KitchenPro Non-Stick Pan Set Classic,Home & Kitchen,Cookware,KitchenPro,460.0,In Stock
+P1082,HomeCraft Non-Stick Pan Set Essential,Home & Kitchen,Cookware,HomeCraft,450.0,In Stock
+P1083,HomeCraft Pressure Cooker,Home & Kitchen,Cookware,HomeCraft,2020.0,In Stock
+P1084,KitchenPro Pressure Cooker Lite,HOME & KITCHEN,Cookware,KitchenPro,4200.0,In Stock
+P1085,HomeCraft Scented Candle Set Pro,Home & Kitchen,Home Decor,HomeCraft,₹460.00,In Stock
+P1086,KitchenPro Table Lamp Classic,Home & Kitchen,Home Decor,KitchenPro,6300.0,In Stock
+P1087,HomeCraft Table Lamp,home & kitchen,Home Decor,HomeCraft,1490.0,In stock
+P1088,HomeCraft Table Lamp Essential,Home & Kitchen,Home Decor,HomeCraft,6910.0,Out of Stock
+P1089,CraftWorks Wall Art Set,Home & Kitchen,Home Decor,CraftWorks,320.0,out of stock
+P1090,KitchenPro Wardrobe Organizer Premium,Home & Kitchen,Storage & Organization,KitchenPro,2400.0,Low Stock
+P1091,KitchenPro Storage Boxes Essential,Home & Kitchen,Storage & Organization,KitchenPro,1190.0,Out of Stock
+P1092,HomeCraft Storage Boxes,Home & Kitchen,Storage & Organization,HomeCraft,2120.0,In Stock
+P1093,HomeCraft Shoe Rack Compact,Home & Kitchen,Storage & Organization,HomeCraft,1390.0,In Stock
+P1094,KitchenPro Wardrobe Organizer Compact,Home & Kitchen,Storage & Organization,KitchenPro,320.0,In Stock
+P1095,CraftWorks Electric Kettle Max,Home & Kitchen,Small Appliances,CraftWorks,4100.0,In Stock
+P1096,KitchenPro Hand Blender Lite,Home & Kitchen,Small Appliances,KitchenPro,1710.0,In Stock
+P1097,KitchenPro Hand Blender,Home & Kitchen,Small Appliances,KitchenPro,2170.0,In Stock
+P1098,KitchenPro Electric Kettle Plus,Home & Kitchen,Small Appliances,KitchenPro,1020.0,In Stock
+P1099,KitchenPro Hand Blender Classic,Home & Kitchen,Small Appliances,KitchenPro,"₹5,170.00",In Stock
+P1100,GlowUp Sunscreen SPF50 Plus,beauty & personal care,Skincare,GlowUp,300.0,In Stock
+P1101,PureGlow Face Serum,Beauty & Personal Care,Skincare,PureGlow,1490.0,INSTOCK
+P1102,VitalCare Face Wash Classic,Beauty & Personal Care,Skincare,VitalCare,180.0,In Stock
+P1103,GlowUp Moisturizer Max,Beauty & Personal Care,Skincare,GlowUp,1520.0,In Stock
+P1104,PureGlow Sunscreen SPF50 Max,Beauty & Personal Care,Skincare,PureGlow,₹220.00,In Stock
+P1105,  VitalCare Hair Serum Premium  ,Beauty & Personal Care,Haircare,VitalCare,330.0,low stock
+P1106,PureGlow Shampoo & Conditioner Set Classic,Beauty & Personal Care,Haircare,PureGlow,210.0,In Stock
+P1107,GlowUp Hair Oil Essential,Beauty & Personal Care,Haircare,GlowUp,240.0,In Stock
+P1108,PureGlow Hair Serum Pro,Beauty & Personal Care,Haircare,PureGlow,790.0,In Stock
+P1109,GlowUp Hair Serum Compact,Beauty & Personal Care,Haircare,GlowUp,370.0,In Stock
+P1110,  GlowUp Kajal & Liner Set Everyday  ,Beauty & Personal Care,Makeup,GlowUp,1760.0,Low Stock
+P1111,VitalCare Kajal & Liner Set Everyday,Beauty & Personal Care,Makeup,VitalCare,250.0,In Stock
+P1112,PureGlow Kajal & Liner Set Lite,Beauty & Personal Care,Makeup,PureGlow,300.0,In Stock
+P1113,GlowUp Compact Kit,Beauty & Personal Care,Makeup,GlowUp,170.0,In Stock
+P1114,GlowUp Matte Lipstick Plus,Beauty & Personal Care,Makeup,GlowUp,650.0,In Stock
+P1115,VitalCare Eau De Parfum Classic,BEAUTY & PERSONAL CARE,Fragrances,VitalCare,170.0,In Stock
+P1116,VitalCare Eau De Parfum,Beauty & Personal Care,Fragrances,VitalCare,200.0,In Stock
+P1117,VitalCare Deo Spray Combo Compact,Beauty & Personal Care,Fragrances,VitalCare,2360.0,In Stock
+P1118,VitalCare Eau De Parfum Compact,Beauty & Personal Care,Fragrances,VitalCare,1340.0,In Stock
+P1119,GlowUp Deo Spray Combo Premium,Beauty & Personal Care,Fragrances,GlowUp,₹220.00,Low Stock
+P1120,ActiveEdge Skipping Rope Everyday,Sports & Fitness,Fitness Equipment,ActiveEdge,2090.0,In Stock
+P1121,ActiveEdge Skipping Rope Deluxe,Sports & Fitness,Fitness Equipment,ActiveEdge,1380.0,In Stock
+P1122,ZenFit Skipping Rope Essential,Sports & Fitness,Fitness Equipment,ZenFit,940.0,Low Stock
+P1123,FitPeak Adjustable Dumbbell Set Plus,Sports & Fitness,Fitness Equipment,FitPeak,1530.0,In Stock
+P1124,ZenFit Resistance Bands Lite,Sports & Fitness,Fitness Equipment,ZenFit,1300.0,Low Stock
+P1125,ZenFit Hiking Backpack Compact,Sports & Fitness,Outdoor & Camping,ZenFit,1350.0,In Stock
+P1126,FitPeak Camping Tent Essential,Sports & Fitness,Outdoor & Camping,FitPeak,1040.0,Low Stock
+P1127,ActiveEdge Trekking Pole Set Essential,Sports & Fitness,Outdoor & Camping,ActiveEdge,1880.0,In Stock
+P1128,ActiveEdge Trekking Pole Set Max,Sports & Fitness,Outdoor & Camping,ActiveEdge,2240.0,Low  Stock
+P1129,ActiveEdge Trekking Pole Set Everyday,Sports & Fitness,Outdoor & Camping,ActiveEdge,5320.0,In Stock
+P1130,ZenFit Foam Roller Everyday,Sports & Fitness,Yoga & Wellness,ZenFit,3060.0,INSTOCK
+P1131,FitPeak Yoga Mat Classic,Sports & Fitness,Yoga & Wellness,FitPeak,770.0,In Stock
+P1132,ActiveEdge Foam Roller Essential,Sports & Fitness,Yoga & Wellness,ActiveEdge,6380.0,Low Stock
+P1133,ActiveEdge Yoga Mat,Sports & Fitness,Yoga & Wellness,ActiveEdge,540.0,In Stock
+P1134,ZenFit Foam Roller Essential,Sports & Fitness,Yoga & Wellness,ZenFit,520.0,In Stock
+P1135,ZenFit Cycling Gloves Essential,Sports & Fitness,Cycling,ZenFit,8760.0,In Stock
+P1136,FitPeak Cycling Helmet Compact,Sports & Fitness,Cycling,FitPeak,2700.0,In Stock
+P1137,  ZenFit Cycling Gloves  ,Sports & Fitness,Cycling,ZenFit,8400.0,In Stock
+P1138,ActiveEdge Cycling Helmet Lite,Sports & Fitness,Cycling,ActiveEdge,2670.0,Out of Stock
+P1139,FitPeak Cycling Helmet Everyday,Sports & Fitness,Cycling,FitPeak,₹690.00,In Stock
+P1140,BrightPage Mystery Novel Premium,Books & Stationery,Fiction,BrightPage,470.0,In Stock
+P1141,PageTurner Mystery Novel Essential,Books & Stationery,Fiction,PageTurner,790.0,In Stock
+P1142,BrightPage Fiction Bestseller Pack Compact,Books & Stationery,Fiction,BrightPage,380.0,In Stock
+P1143,PageTurner Fiction Bestseller Pack Classic,Books & Stationery,Fiction,PageTurner,140.0,In Stock
+P1144,BrightPage Fiction Bestseller Pack Classic,Books & Stationery,Fiction,BrightPage,130.0,In Stock
+P1145,PageTurner Biography Compact,Books & Stationery,Non-Fiction,PageTurner,810.0,In Stock
+P1146,PageTurner Self-Help Book Essential,Books & Stationery,Non-Fiction,PageTurner,250.0,Out of Stock
+P1147,BrightPage Biography Compact,Books & Stationery,Non-Fiction,BrightPage,210.0,In Stock
+P1148,  BrightPage Biography Plus  ,Books & Stationery,Non-Fiction,BrightPage,230.0,In Stock
+P1149,PageTurner Self-Help Book,Books & Stationery,Non-Fiction,PageTurner,1260.0,In Stock
+P1150,PageTurner Desk Organizer Plus,Books & Stationery,Office Supplies,PageTurner,280.0,In stock
+P1151,PageTurner Sticky Notes Pack Classic,Books & Stationery,Office Supplies,PageTurner,1260.0,In Stock
+P1152,BrightPage Desk Organizer Compact,Books & Stationery,Office Supplies,BrightPage,360.0,Out of Stock
+P1153,PageTurner Desk Organizer Essential,Books & Stationery,Office Supplies,PageTurner,700.0,Low Stock
+P1154,  BrightPage Sticky Notes Pack  ,Books & Stationery,Office Supplies,BrightPage,140.0,Low Stock
+P1155,PageTurner Activity Book Deluxe,Books & Stationery,Kids' Books,PageTurner,140.0,In-Stock
+P1156,BrightPage Picture Book Set Premium,Books & Stationery,Kids' Books,BrightPage,640.0,In Stock
+P1157,BrightPage Picture Book Set Classic,Books & Stationery,Kids' Books,BrightPage,930.0,In Stock
+P1158,PageTurner Picture Book Set Max,Books & Stationery,Kids' Books,PageTurner,340.0,In Stock
+P1159,PageTurner Picture Book Set Pro,BOOKS & STATIONERY,Kids' Books,PageTurner,1200.0,out of stock
+P1160,FreshMart Cold-Pressed Juice Pack Compact,Grocery & Gourmet,Snacks & Beverages,FreshMart,70.0,Out of Stock
+P1161,FreshMart Cold-Pressed Juice Pack Pro,Grocery & Gourmet,Snacks & Beverages,FreshMart,140.0,Out of Stock
+P1162,DailyHarvest Cold-Pressed Juice Pack Deluxe,GROCERY & GOURMET,Snacks & Beverages,DailyHarvest,70.0,In Stock
+P1163,DailyHarvest Cold-Pressed Juice Pack Pro,Grocery & Gourmet,Snacks & Beverages,DailyHarvest,550.0,In Stock
+P1164,DailyHarvest Herbal Tea Box Pro,Grocery & Gourmet,Snacks & Beverages,DailyHarvest,1360.0,In Stock
+P1165,DailyHarvest Protein Bar Box Lite,Grocery & Gourmet,Health Foods,DailyHarvest,80.0,In Stock
+P1166,FreshMart Organic Honey Compact,Grocery & Gourmet,Health Foods,FreshMart,100.0,In Stock
+P1167,FreshMart Organic Honey Max,Grocery & Gourmet,Health Foods,FreshMart,60.0,In Stock
+P1168,DailyHarvest Protein Bar Box Pro,Grocery & Gourmet,Health Foods,DailyHarvest,60.0,In Stock
+P1169,DailyHarvest Multigrain Muesli,Grocery & Gourmet,Health Foods,DailyHarvest,120.0,In Stock
+P1170,DailyHarvest Cold-Pressed Oil Deluxe,Grocery & Gourmet,Cooking Essentials,DailyHarvest,60.0,Out of Stock
+P1171,DailyHarvest Spice Combo Pack,Grocery & Gourmet,Cooking Essentials,DailyHarvest,₹860.00,In Stock
+P1172,DailyHarvest Spice Combo Pack Essential,Grocery & Gourmet,Cooking Essentials,DailyHarvest,1100.0,Out of Stock
+P1173,FreshMart Cold-Pressed Oil Everyday,Grocery & Gourmet,Cooking Essentials,FreshMart,₹80.00,In Stock
+P1174,FreshMart Spice Combo Pack Everyday,Grocery & Gourmet,Cooking Essentials,FreshMart,780.0,Low Stock
+P1175,DailyHarvest Specialty Coffee Beans Pro,Grocery & Gourmet,Gourmet & Specialty,DailyHarvest,90.0,In Stock
+P1176,DailyHarvest Specialty Coffee Beans Compact,Grocery & Gourmet,Gourmet & Specialty,DailyHarvest,100.0,In Stock
+P1177,FreshMart Gourmet Chocolate Box Classic,Grocery & Gourmet,Gourmet & Specialty,FreshMart,1860.0,Low Stock
+P1178,DailyHarvest Specialty Coffee Beans Premium,Grocery & Gourmet,Gourmet & Specialty,DailyHarvest,60.0,Out of Stock
+P1179,FreshMart Specialty Coffee Beans Pro,Grocery & Gourmet,Gourmet & Specialty,FreshMart,1300.0,Low Stock
+P1112,PureGlow Kajal & Liner Set Lite,Beauty & Personal Care,Makeup,PureGlow,300.0,In Stock
+P1063,ActiveEdge Sneakers Max,Footwear,Men's Footwear,ActiveEdge,"₹4,940.00",In Stock
+P1047,MetroStyle Maxi Dress Max,Fashion & Apparel,Women's Clothing,MetroStyle,1750.0,In Stock
+P1156,BrightPage Picture Book Set Premium,Books & Stationery,Kids' Books,BrightPage,640.0,In Stock
+P1013,TechNova Cooling Pad Plus,Electronics,Laptop Accessories,TechNova,6270.0,In Stock
+P1051,ComfortZone Kids T-Shirt Classic,Fashion & Apparel,Kids' Wear,ComfortZone,₹610.00,In-Stock
+,,,,,,
